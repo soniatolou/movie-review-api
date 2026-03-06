@@ -1,0 +1,1 @@
+Heyyy! This is a backend project I built together with a classmate as part of our DevOps course. We wanted to create a solid API for managing movie reviews, focusing on how to connect a Python backend with a relational database.
